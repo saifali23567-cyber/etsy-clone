@@ -1,0 +1,405 @@
+:root {
+  --etsy-orange: #f1641f;
+  --etsy-dark: #222;
+  --etsy-gray: #f5f5f5;
+  --text: #2d2d2d;
+  --light-gray: #e1e1e1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* Top Nav */
+.top-nav {
+  background: var(--etsy-dark);
+  color: white;
+  padding: 8px 0;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Header */
+header {
+  background: white;
+  border-bottom: 1px solid var(--light-gray);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.main-header {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 6px 15px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  font-family: Georgia;
+  color: var(--etsy-orange);
+}
+
+.categorydisplay {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 10px;
+  color: #222;
+}
+
+.search-bar {
+    display: flex; /* Aligns input and button side-by-side */
+    align-items: center; /* Centers items vertically */
+    width: 100%; /* Adjust width as needed */
+    max-width: 800px; 
+    height: 50px; 
+    border: 2px solid #000; /* Black border for the entire container */
+    border-radius: 50px; /* Fully rounded corners for the container */
+    overflow: hidden; /* Ensures contents respect the border-radius */
+}
+
+.search-bar input {
+    flex-grow: 1; /* Allows the input to take up the remaining space */
+    height: 100%; 
+    padding: 0 15px; /* Adjust padding for text */
+    border: none; /* Remove default input border */
+    outline: none; /* Remove outline on focus */
+    font-size: 16px;
+    box-sizing: border-box; /* Ensures padding is included in the element's total width/height */
+}
+
+.search-bar button {
+   height: 40px; /* Smaller height than the container for visual effect */
+    width: 40px;
+    background-color: #ff6600; /* Orange background color */
+    border: none; /* Remove default button border */
+    border-radius: 50%; /* Makes the button perfectly circular */
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white; /* Color of the search icon */
+    margin-right: 5px; /* Adds a small gap from the right edge */
+
+}
+
+.categorydisplay2 {
+    background: white;
+    padding: 12px 20px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;        /* This vertically centers the links */
+    gap: 60px;                  /* Replaces margin-right on <a> */
+    min-height: 20px;
+}
+
+.categorydisplay2 a {
+    text-decoration: none;
+    color: #555;
+    font-size: 15px;
+    font-family: Georgia;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.header-actions a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-actions i {
+  font-size: 20px;
+}
+
+.cart {
+  position: relative;
+}
+
+.cart::after {
+  content: "2";
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: var(--etsy-orange);
+  color: white;
+  font-size: 12px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.favourite {
+  position: relative;
+}
+
+.favourite::after {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: var(--etsy-orange);
+  color: white;
+  font-size: 12px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gift {
+  position: relative;
+}
+
+.gift::after {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: var(--etsy-orange);
+  color: white;
+  font-size: 12px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Hero */
+.multi-hero {
+    max-width: 1400px;
+    margin: 40px auto; /* Adds space above and below the section */
+    padding: 0 20px;
+}
+
+.multi-hero-grid {
+    display: grid; /* Use a grid layout */
+    grid-template-columns: 2fr 1fr; /* Creates exactly two equal columns */
+    gap: 30px; /* Space between the two hero cards */
+}
+
+.hero-card {
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.hero-card-1 {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://i.etsystatic.com/36367507/r/il/e25b59/7353717581/il_600x600.7353717581_d4m7.jpg'); /* Image for the first card */
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-card-2 {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://i.etsystatic.com/23216012/r/il/11a703/6277053194/il_600x600.6277053194_n7lf.jpg'); /* Image for the second card */
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-card h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.hero-card p {
+    margin-bottom: 25px;
+}
+
+
+.btn-primary {
+  background: var(--etsy-orange);
+  color: white;
+  padding: 14px 32px;
+  border-radius: 50px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #d85613;
+}
+
+/* Categories */
+.categories {
+  max-width: 1400px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.categories h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.cat-card {
+  text-align: center;
+  transition: 0.3s;
+}
+
+.cat-card:hover {
+  transform: translateY(-5px);
+}
+
+.cat-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.cat-card h3 {
+  font-size: 18px;
+}
+
+/* Featured Items */
+.featured {
+  background: var(--etsy-gray);
+  padding: 80px 20px;
+}
+
+.featured-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.featured h2 {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.item-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.item-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+}
+
+.item-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.item-info {
+  padding: 16px;
+}
+
+.item-info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.shop-name {
+  color: #717171;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-weight: bold;
+  color: var(--etsy-orange);
+  font-size: 18px;
+}
+
+.rating {
+  color: #f39c12;
+  font-size: 14px;
+}
+
+/* Footer */
+footer {
+  background: var(--etsy-dark);
+  color: white;
+  padding: 60px 20px 30px;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+}
+
+.footer-col h4 {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer-col ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero h1 { font-size: 36px; }
+  .hero p { font-size: 18px; }
+}
